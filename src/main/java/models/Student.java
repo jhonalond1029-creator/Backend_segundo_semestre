@@ -1,6 +1,6 @@
 package models;
  //la clase publica los atributos privados//
-public class Students {
+public class Student {
 
      /**
       * existen dos contructores principales
@@ -14,9 +14,9 @@ public class Students {
     private String email;
     private String phone;
 
-    public Students(long id, String firstName,String lastName, String email, String phone){
+    public Student(long id, String firstName, String lastName, String email, String phone){
 
-     //"t"his" significa perteneciente a la clase//
+     //"this" significa perteneciente a la clase//
 
         this.id=id;
         this.firstName=firstName;
@@ -26,7 +26,7 @@ public class Students {
 
     }
 
-     public Students() {
+     public Student() {
 
      }
 

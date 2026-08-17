@@ -2,20 +2,20 @@ package models;
 
 import java.time.LocalDateTime;
 
-public class Courses {
+public class Course {
 
     /*private int idProfesor = 0;*/
 
-    private int idCurso;
+    private long idCourse;
     private String materia;
     private String horario ;
     private String descripcion ;
     private int capacidadMaxima;
     private String createAt;
 
-    public Courses(int idCurso, String materia, String horario, String descripcion, int capacidadMaxima){
+    public Course(long idCourse, String materia, String horario, String descripcion, int capacidadMaxima){
 
-        this.idCurso = idCurso;
+        this.idCourse = idCourse;
         this.materia = materia;
         this.horario = horario;
         this.descripcion = descripcion;
@@ -24,12 +24,12 @@ public class Courses {
 
     }
 
-    public int getIdCurso() {
-        return idCurso;
+    public long getIdCourse() {
+        return idCourse;
     }
 
-    public void setIdCurso(int idCurso) {
-        this.idCurso = idCurso;
+    public void setIdCourse(int idCourse) {
+        this.idCourse = idCourse;
     }
 
     public String getMateria() {

@@ -76,7 +76,7 @@ public class DataStore {
     }
 
     public List<Course> getAllCourses (long idCourses){
-        return listCours;
+        return new ArrayList<>(listCours);
     }
 
 

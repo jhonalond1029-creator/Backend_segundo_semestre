@@ -69,7 +69,7 @@ public class DataStore {
 
     public void deleteCourse (long idCourse){
 
-        Course course = (Course) getAllCourses(idCourse);
+        Course course = (Course) getCourse(idCourse);
         if (course != null){
             listCours.remove(idCourse);
         }
